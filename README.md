@@ -35,6 +35,7 @@ Each of these ships with tests and CI; two have live demos you can click right n
 | **[Aquify ATX](https://github.com/billdmar/aquify-atx)** · [🌐 live](https://aquify-atx.vercel.app) | Full-stack map of 30+ Austin water fountains with Firebase auth, community reviews, and a climate-driven hydration recommendation engine using live weather. **150 tests, CI green.** | React · Vite · Firebase · Leaflet |
 | **[Travel AI](https://github.com/billdmar/travel-ai-tai)** · [🌐 live](https://travel-ai-tai.onrender.com) | LLM travel-itinerary generator: async REST API with a preference→prompt recommendation engine, response caching, rate limiting, and a multi-step React UI. | FastAPI · React · OpenAI · Docker |
 | **[ASL Sign-Language CNN](https://github.com/billdmar/asl-cnn-classifier)** | Real-time American Sign Language recognition across 29 classes — PyTorch CNN + MobileNetV2, OpenCV live-camera inference, and latency benchmarking. **94% test coverage.** | PyTorch · OpenCV · Python |
+| **[Edutok](https://github.com/billdmar/Edutok)** | TikTok-style AI learning feed: Gemini-generated flashcards with spaced repetition, gamification, and a never-empty resilience guarantee. **74 tests, 0 lint warnings, @Observable, CI.** | SwiftUI · Gemini · Firebase · Observation |
 | **[SystemVerilog FIFO Verification Suite](https://github.com/billdmar/fifo-verification-suite)** | Sync, async (dual-clock CDC) & AXI4-Stream FIFOs **formally proven** with SymbiYosys (BMC + k-induction + liveness), Verilator-simulated to 100% coverage closure, and FPGA-characterized on ECP5 + iCE40. | SystemVerilog · SVA · SymbiYosys · Verilator · Yosys/nextpnr |
 
 <details>
@@ -42,7 +43,6 @@ Each of these ships with tests and CI; two have live demos you can click right n
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **[Edutok](https://github.com/billdmar/Edutok)** | A TikTok-style learning app — AI-generated flashcards on any topic, with streaks, achievements, and a global leaderboard. | SwiftUI · Gemini · Firebase |
 | **[SafeWalk](https://github.com/billdmar/SafeWalk)** | An AI safety companion that checks in on you while you walk alone at night and escalates to emergency contacts if you stop responding. | SwiftUI · Gemini · Core Location · MapKit |
 | **[PomodoroTimer](https://github.com/billdmar/PomodoroTimer)** | A polished Pomodoro focus-timer with customizable sessions, a focus-mode lock, stats, and a Firebase leaderboard. | SwiftUI · Firebase |
 
