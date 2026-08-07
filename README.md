@@ -1,6 +1,6 @@
 # Hi, I'm William Mar 👋
 
-Electrical & Computer Engineering student at **The University of Texas at Austin**, building software end-to-end across the stack — **full-stack web apps, applied ML, LLM-powered services, and even formally-verified hardware (SystemVerilog)**. I like shipping things that actually run: most of my projects have a live demo or a green CI badge, not just a README.
+Electrical & Computer Engineering student at **The University of Texas at Austin**, building software end-to-end across the stack — **low-latency C++ systems, full-stack web apps, applied ML, LLM-powered services, and even formally-verified hardware (SystemVerilog)**. I like shipping things that actually run: most of my projects have a live demo or a green CI badge, not just a README.
 
 🎯 **Seeking Software Engineering internships for Fall 2026 & Spring 2027.**
 📍 Austin, TX
@@ -12,6 +12,7 @@ Electrical & Computer Engineering student at **The University of Texas at Austin
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-orange)
 
@@ -32,6 +33,7 @@ Each of these ships with tests and CI; two have live demos you can click right n
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| **[nanobook](https://github.com/billdmar/nanobook)** | C++20 NASDAQ TotalView-ITCH 5.0 limit order book + price-time matching engine, engineered like HFT infra: a **zero-allocation hot path** (proven by a counting-allocator test), **O(1) top-of-book** via an occupancy bitmap, and a lock-free symbol-sharded pipeline — verified against a `std::map` oracle over millions of messages, 67.7M-execution fuzzing, ASan/UBSan/TSan, **~99% coverage**, and a real 268M-message trading day. | C++20 · CMake · GoogleTest · libFuzzer |
 | **[Aquify ATX](https://github.com/billdmar/aquify-atx)** · [🌐 live](https://aquify-atx.vercel.app) | Full-stack map of 30+ Austin water fountains with Firebase auth, community reviews, and a climate-driven hydration recommendation engine using live weather. **150 tests, CI green.** | React · Vite · Firebase · Leaflet |
 | **[Travel AI](https://github.com/billdmar/travel-ai-tai)** · [🌐 live](https://travel-ai-tai.onrender.com) | LLM travel-itinerary generator: async REST API with a preference→prompt recommendation engine, response caching, rate limiting, and a multi-step React UI. | FastAPI · React · OpenAI · Docker |
 | **[ASL Sign-Language CNN](https://github.com/billdmar/asl-cnn-classifier)** | Real-time American Sign Language recognition across 29 classes — PyTorch CNN + MobileNetV2, OpenCV live-camera inference, and latency benchmarking. **94% test coverage.** | PyTorch · OpenCV · Python |
