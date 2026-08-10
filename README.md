@@ -1,6 +1,6 @@
 # Hi, I'm William Mar 👋
 
-Electrical & Computer Engineering student at **The University of Texas at Austin**, building software end-to-end across the stack — **low-latency C++ systems, full-stack web apps, applied ML, LLM-powered services, and even formally-verified hardware (SystemVerilog)**. I like shipping things that actually run: most of my projects have a live demo or a green CI badge, not just a README.
+Electrical & Computer Engineering student at **The University of Texas at Austin**, building software end-to-end across the stack — **low-latency C++ systems, safety-critical embedded firmware (Zephyr RTOS), full-stack web apps, applied ML, LLM-powered services, and even formally-verified hardware (SystemVerilog)**. I like shipping things that actually run: most of my projects have a live demo or a green CI badge, not just a README.
 
 🎯 **Seeking Software Engineering internships for Fall 2026 & Spring 2027.**
 📍 Austin, TX
@@ -14,6 +14,8 @@ Electrical & Computer Engineering student at **The University of Texas at Austin
 ![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![Zephyr RTOS](https://img.shields.io/badge/Zephyr%20RTOS-7929D5?logo=zephyrproject&logoColor=white)
+![Embedded](https://img.shields.io/badge/Embedded%20%2F%20ARM%20Cortex--M-555)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-orange)
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -33,6 +35,7 @@ Each of these ships with tests and CI; two have live demos you can click right n
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| **[governor](https://github.com/billdmar/governor)** · [![ci](https://github.com/billdmar/governor/actions/workflows/ci.yml/badge.svg)](https://github.com/billdmar/governor/actions/workflows/ci.yml) | Production-style **Zephyr RTOS** telemetry-and-control node, verified like safety-critical software: HAL-abstracted sensor drivers, a 100 Hz PID loop, a CRC-framed reliable UART link (ARQ + dedup), and an explicit `INIT→RUN→DEGRADED→SAFE_STOP` safety state machine. Proven with a **16-scenario fault-injection matrix** (required safe-state outcomes + deterministic replays), **178.8M-run libFuzzer+ASan** on the parser with zero findings, property tests, **98% coverage**, zero post-init allocation, and **CI on simulated hardware** (QEMU + Renode STM32). Emulated timing honestly labeled. | Zephyr · C · Renode · QEMU · libFuzzer · Python |
 | **[nanobook](https://github.com/billdmar/nanobook)** | C++20 NASDAQ TotalView-ITCH 5.0 limit order book + price-time matching engine, engineered like HFT infra: a **zero-allocation hot path** (proven by a counting-allocator test), **O(1) top-of-book** via an occupancy bitmap, and a lock-free symbol-sharded pipeline — verified against a `std::map` oracle over millions of messages, 67.7M-execution fuzzing, ASan/UBSan/TSan, **~99% coverage**, and a real 268M-message trading day. | C++20 · CMake · GoogleTest · libFuzzer |
 | **[Aquify ATX](https://github.com/billdmar/aquify-atx)** · [🌐 live](https://aquify-atx.vercel.app) | Full-stack map of 30+ Austin water fountains with Firebase auth, community reviews, and a climate-driven hydration recommendation engine using live weather. **150 tests, CI green.** | React · Vite · Firebase · Leaflet |
 | **[Travel AI](https://github.com/billdmar/travel-ai-tai)** · [🌐 live](https://travel-ai-tai.onrender.com) | LLM travel-itinerary generator: async REST API with a preference→prompt recommendation engine, response caching, rate limiting, and a multi-step React UI. | FastAPI · React · OpenAI · Docker |
