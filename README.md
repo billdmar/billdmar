@@ -40,7 +40,7 @@ Each ships with a real test suite and green CI; several have a live demo or full
 | **[nanobook](https://github.com/billdmar/nanobook)** | C++20 NASDAQ TotalView-ITCH 5.0 limit order book + price-time matching engine, engineered like HFT infra: a **zero-allocation hot path** (proven by a counting-allocator test), **O(1) top-of-book** via an occupancy bitmap, and a lock-free symbol-sharded pipeline — verified against a `std::map` oracle over millions of messages, 67.7M-execution fuzzing, ASan/UBSan/TSan, **~99% coverage**, and a real 268M-message trading day. | C++20 · CMake · GoogleTest · libFuzzer |
 | **[vol-lab](https://github.com/billdmar/vol-lab)** | Options-pricing & implied-volatility-surface engine on real Deribit data — **four cross-verified pricing engines** (Black–Scholes, CRR binomial, Monte Carlo, Longstaff–Schwartz American), SVI smile calibration under no-arbitrage (Durrleman `g(k) ≥ 0` butterfly gate), and an IV solver that returns `None` on vega-collapse instead of a plausible-but-wrong vol. **201 property-based tests, 96% coverage, mypy-clean.** | Python · NumPy/SciPy · Hypothesis |
 | **[micro-lab](https://github.com/billdmar/micro-lab)** | Market-microstructure research platform: independent NASDAQ order-book reconstruction validated to **100% exact transitions over 1,673,089 events**, a from-scratch statistics engine golden-tested to 1e-8, purged/embargoed walk-forward CV, and Benjamini–Hochberg FDR control over a pre-registered 17-test family — honest statistics, no PnL claims. **160+ tests, ~97% coverage (≥90% gated).** | Python · pandas · statsmodels · scikit-learn |
-| **[quorum](https://github.com/billdmar/quorum)** | Raft consensus + replicated key-value store in Go — a deterministic-simulation core stress-tested over **140,000 adversarial fault schedules** (message loss, partitions, crashes), checked for **linearizability with Porcupine** plus Raft invariant monitors, and `go test -race` clean. The Jepsen / FoundationDB-style rigor infra teams screen for. | Go · Raft · Porcupine · DST |
+| **[quorum](https://github.com/billdmar/quorum)** | Raft consensus + replicated key-value store in Go — a deterministic-simulation core stress-tested over **140,000 adversarial fault schedules** (message loss, partitions, crashes), checked for **linearizability with Porcupine** plus Raft invariant monitors, and `go test -race` clean — Jepsen / FoundationDB-style verification rigor. | Go · Raft · Porcupine · DST |
 | **[SystemVerilog FIFO Verification Suite](https://github.com/billdmar/fifo-verification-suite)** | Sync, async (dual-clock CDC) & AXI4-Stream FIFOs **formally proven** with SymbiYosys (BMC + k-induction + liveness), Verilator-simulated to 100% coverage closure, and FPGA-characterized on ECP5 + iCE40. | SystemVerilog · SVA · SymbiYosys · Verilator · Yosys/nextpnr |
 | **[ASL Sign-Language CNN](https://github.com/billdmar/asl-cnn-classifier)** · [🌐 live](https://asl-cnn-classifier.vercel.app) | Real-time American Sign Language recognition running **100% in-browser** (MobileNetV2 → ONNX Runtime Web + MediaPipe) behind a full PyTorch training/eval pipeline, with a **cross-language TS↔PyTorch numeric parity gate (~5e-7) enforced in CI**. Ships an **honest cross-dataset accuracy story** — 55.5% (59.8% on static A–Y), not the leakage-inflated 96.9% same-dataset figure. | PyTorch · ONNX · Next.js · TypeScript |
 
@@ -58,13 +58,6 @@ Each ships with a real test suite and green CI; several have a live demo or full
 | **[PomodoroTimer](https://github.com/billdmar/PomodoroTimer)** | A polished Pomodoro focus-timer with customizable sessions, a focus-mode lock, stats, and a Firebase leaderboard. | SwiftUI · Firebase |
 
 </details>
-
----
-
-### 📊 GitHub stats
-
-![William's GitHub stats](https://github-readme-stats.vercel.app/api?username=billdmar&show_icons=true&hide_border=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=billdmar&layout=compact&hide_border=true&theme=default)
 
 ---
 
